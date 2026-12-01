@@ -50,8 +50,11 @@ After the source files are added to this repository, run build_and_setup.bat on 
 ## License
 
 Mrtrar is distributed under the **Mrtrar Custom License**. You may use, study, modify, and improve the software under its terms. Malicious and harmful uses are prohibited.
-
 See the [LICENSE](LICENSE) file for the complete terms.
+
+❤️ Support Mrtrar
+
+"If you would like to support the development of Mrtrar, you will be able to make voluntary contributions in the future. Your support is valuable to us!"
 
 **Developed by Ahmet Mert (MertPro9)**
 
