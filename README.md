@@ -53,6 +53,6 @@ Mrtrar is distributed under the **Mrtrar Custom License**. You may use, study, m
 
 See the [LICENSE](LICENSE) file for the complete terms.
 
-**Developed by MertPro9**
+**Developed by Ahmet Mert (MertPro9)**
 
 *Mrtrar – Your archives, your control.*
