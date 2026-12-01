@@ -49,9 +49,42 @@ After the source files are added to this repository, run build_and_setup.bat on 
 
 ## License
 
-No open-source license has been selected yet. Until a license is added, all rights remain with the copyright holder.
+# MVT Custom License
 
----
+**Copyright (c) 2026 Ahmet Mert Gündüz. All rights reserved.**
+
+## 1. Permission to Use and Modify
+Permission is granted to use, study, modify, improve, and develop the MVT software and its source code, provided that all conditions of this license are followed.
+
+## 2. Copyright Ownership
+All original code, designs, names, and materials belonging to MVT remain the intellectual property of **Ahmet Mert Gündüz**. Modifying or improving the software does not transfer ownership of the original work.
+
+## 3. Prohibited Uses
+MVT and any modified or derivative versions must not be used for:
+- Illegal activities or criminal purposes.
+- Malware, viruses, spyware, or other harmful software.
+- Harming, exploiting, deceiving, or compromising other people or their devices.
+- Any malicious or abusive purpose.
+
+## 4. Sharing and Distribution
+Modified versions may be shared and distributed, provided that:
+- This license and the original copyright notice remain included.
+- Changes are clearly identified.
+- The original creator, Ahmet Mert Gündüz, is properly credited.
+- The software is not presented as the original, unmodified version.
+
+## 5. Sharing Your Improvements
+If you develop your own version, improvements, features, or modifications of MVT, the creator would be very happy if you shared or sent your work to **Ahmet Mert Gündüz**. This is entirely voluntary, but your contributions and ideas would be greatly appreciated!
+
+## 6. No Warranty
+The software is provided "AS IS", without warranty of any kind. The creator is not responsible for damages or problems resulting from its use.
+
+## 7. Acceptance
+By using, modifying, or distributing MVT, you agree to follow the terms of this license.
+
+**Created by Ahmet Mert Gündüz**  
+**MVT – Built to be improved.**
+
 
 **Developed by MertPro9**
 
